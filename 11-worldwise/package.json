@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "eslint-config-react-app": "^7.0.1",
+    "vite-plugin-eslint": "^1.8.1"
+  },
+  "dependencies": {
+    "react-router-dom": "^6.30.6"
+  }
+}
